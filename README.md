@@ -26,4 +26,4 @@
 Get the latest version of the bot and start automating your arbitrage strategy today:
 
 👉 **[Download from Releases](../../releases)**
-                                            
+                                             
